@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 43" width="400" height="43" preserveAspectRatio="none" role="img" aria-label="linkedin: linkedin.com/in/petar-simonovic-b904661aa">
+<title>linkedin: linkedin.com/in/petar-simonovic-b904661aa</title>
+<style>svg{--bg:#0d1117;--bar:#151b23;--line:#30363d;--t:#d1d7e0;--m:#7d8590;--g:#3fb950;--dot:#30363d}@media (prefers-color-scheme: light){svg{--bg:#ffffff;--bar:#f6f8fa;--line:#d1d9e0;--t:#1f2328;--m:#6e7781;--g:#1a7f37;--dot:#d1d9e0}}text{font-family:ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", "DejaVu Sans Mono", monospace;font-size:13.5px;font-variant-ligatures:none;white-space:pre;fill:var(--t)}.bg{fill:var(--bg)}.bar{fill:var(--bar)}.ln{stroke:var(--line)}.dot{fill:var(--dot)}.frame{fill:none;stroke:var(--line)}.m{fill:var(--m)}.pr{fill:var(--g)}.cur{fill:var(--t)}.ul{stroke:var(--m);stroke-opacity:.7}.tc{opacity:0}.cv{fill:var(--bg);opacity:0;animation:wipe 0.08s linear backwards}@keyframes wipe{from{opacity:1;transform:translateX(0)}to{opacity:1;transform:translateX(378px)}}@keyframes in{from{opacity:0}to{opacity:1}}@keyframes key{from{fill-opacity:0}to{fill-opacity:1}}@keyframes on{from{opacity:1}to{opacity:1}}.row{animation:in 1ms linear both}.k{animation:key 1ms linear both}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs><clipPath id="ta"><rect x="11" y="-2" width="378" height="47"/></clipPath></defs>
+<path class="bg" d="M.5 -2V45H399.5V-2Z"/>
+<text x="14" y="15.47" textLength="64.8" xml:space="preserve"><tspan class="m">linkedin</tspan></text>
+<text x="14" y="36.98" textLength="348.3" xml:space="preserve">  linkedin.com/in/petar-simonovic-b904661aa</text>
+<path class="ul" d="M30.2 40.5h332.1"/>
+<g clip-path="url(#ta)">
+<rect class="cv" x="11" y="0" width="378" height="21.5" style="animation-delay:7.64s"/>
+<rect class="cv" x="11" y="21.5" width="378" height="21.5" style="animation-delay:7.72s"/>
+</g>
+<path class="frame" d="M.5 -2V45M399.5 -2V45"/>
+</svg>

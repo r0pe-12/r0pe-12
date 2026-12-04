@@ -1,64 +1,91 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 835" width="400" height="835" role="img" aria-label="Terminal session: whoami, stack, work, history, contact">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 801" width="400" height="801" preserveAspectRatio="none" role="img" aria-label="Terminal session: whoami, stack, work, history, contact">
 <title>Terminal session: whoami, stack, work, history, contact</title>
-<style>svg{--bg:#0d1117;--bar:#151b23;--line:#30363d;--t:#d1d7e0;--m:#7d8590;--g:#3fb950;--dot:#30363d}@media (prefers-color-scheme: light){svg{--bg:#ffffff;--bar:#f6f8fa;--line:#d1d9e0;--t:#1f2328;--m:#6e7781;--g:#1a7f37;--dot:#d1d9e0}}text{font-family:ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", "DejaVu Sans Mono", monospace;font-size:13.5px;font-variant-ligatures:none;white-space:pre;fill:var(--t)}.bg{fill:var(--bg)}.bar{fill:var(--bar)}.ln{stroke:var(--line)}.dot{fill:var(--dot)}.frame{fill:none;stroke:var(--line)}.m{fill:var(--m)}.pr{fill:var(--g)}.cur{fill:var(--t)}.arr{fill:none;stroke:var(--t);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.tc{opacity:0}@keyframes in{from{opacity:0}to{opacity:1}}@keyframes key{from{fill-opacity:0}to{fill-opacity:1}}@keyframes on{from{opacity:1}to{opacity:1}}.row{animation:in 1ms linear both}.k{animation:key 1ms linear both}@media (prefers-reduced-motion: reduce){*{animation:none!important}}@keyframes mv1{to{transform:translateX(48.6px)}}@keyframes mv2{to{transform:translateX(105.3px)}}@keyframes mv3{to{transform:translateX(72.9px)}}@keyframes mv4{to{transform:translateX(137.7px)}}@keyframes mv5{to{transform:translateX(72.9px)}}</style>
-<defs><clipPath id="win"><rect x=".5" y=".5" width="399" height="834" rx="8"/></clipPath></defs>
-<g clip-path="url(#win)">
-<rect class="bg" width="400" height="835"/>
-<rect class="bar" width="400" height="32"/>
+<style>svg{--bg:#0d1117;--bar:#151b23;--line:#30363d;--t:#d1d7e0;--m:#7d8590;--g:#3fb950;--dot:#30363d}@media (prefers-color-scheme: light){svg{--bg:#ffffff;--bar:#f6f8fa;--line:#d1d9e0;--t:#1f2328;--m:#6e7781;--g:#1a7f37;--dot:#d1d9e0}}text{font-family:ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", "DejaVu Sans Mono", monospace;font-size:13.5px;font-variant-ligatures:none;white-space:pre;fill:var(--t)}.bg{fill:var(--bg)}.bar{fill:var(--bar)}.ln{stroke:var(--line)}.dot{fill:var(--dot)}.frame{fill:none;stroke:var(--line)}.m{fill:var(--m)}.pr{fill:var(--g)}.cur{fill:var(--t)}.ul{stroke:var(--m);stroke-opacity:.7}.tc{opacity:0}.cv{fill:var(--bg);opacity:0;animation:wipe 0.08s linear backwards}@keyframes wipe{from{opacity:1;transform:translateX(0)}to{opacity:1;transform:translateX(378px)}}@keyframes in{from{opacity:0}to{opacity:1}}@keyframes key{from{fill-opacity:0}to{fill-opacity:1}}@keyframes on{from{opacity:1}to{opacity:1}}.row{animation:in 1ms linear both}.k{animation:key 1ms linear both}@media (prefers-reduced-motion: reduce){*{animation:none!important}}@keyframes mv1{to{transform:translateX(48.6px)}}@keyframes mv2{to{transform:translateX(105.3px)}}@keyframes mv3{to{transform:translateX(72.9px)}}@keyframes mv4{to{transform:translateX(137.7px)}}@keyframes mv5{to{transform:translateX(72.9px)}}</style>
+<defs><clipPath id="ta"><rect x="11" y="-2" width="378" height="805"/></clipPath></defs>
+<path class="bg" d="M.5 803V8.5a8 8 0 0 1 8-8H391.5a8 8 0 0 1 8 8V803Z"/>
+<path class="bar" d="M.5 32V8.5a8 8 0 0 1 8-8H391.5a8 8 0 0 1 8 8V32Z"/>
 <path class="ln" d="M0 32.5 H400"/>
-</g>
 <circle class="dot" cx="18.45" cy="16.5" r="4.46"/>
 <circle class="dot" cx="33.16" cy="16.5" r="4.46"/>
 <circle class="dot" cx="47.86" cy="16.5" r="4.46"/>
 <text class="m" x="200" y="21.09" text-anchor="middle">r0pe-12@github: ~</text>
-<g class="row" style="animation-delay:0.2s">
-<text x="14" y="58.48" textLength="64.8" xml:space="preserve"><tspan class="pr">$</tspan> <tspan class="k" style="animation-delay:0.47s">w</tspan><tspan class="k" style="animation-delay:0.5s">h</tspan><tspan class="k" style="animation-delay:0.53s">o</tspan><tspan class="k" style="animation-delay:0.56s">a</tspan><tspan class="k" style="animation-delay:0.59s">m</tspan><tspan class="k" style="animation-delay:0.62s">i</tspan></text>
-<rect class="cur tc" x="30.2" y="46.87" width="7.45" height="15.66" style="animation:mv1 0.18s steps(6) 0.44s both,on 0.5s linear 0.2s"/>
+<g class="row" style="animation-delay:0.3s">
+<text x="14" y="58.98" textLength="64.8" xml:space="preserve"><tspan class="pr">$</tspan> <tspan class="k" style="animation-delay:0.65s">w</tspan><tspan class="k" style="animation-delay:0.7s">h</tspan><tspan class="k" style="animation-delay:0.75s">o</tspan><tspan class="k" style="animation-delay:0.8s">a</tspan><tspan class="k" style="animation-delay:0.85s">m</tspan><tspan class="k" style="animation-delay:0.9s">i</tspan></text>
+<rect class="cur tc" x="30.2" y="47.37" width="7.45" height="15.66" style="animation:mv1 0.3s steps(6) 0.6s both,on 0.78s linear 0.3s"/>
 </g>
-<text class="row" x="14" y="79.97" textLength="340.2" xml:space="preserve" style="animation-delay:0.72s">petar simonović · bijelo polje, montenegro</text>
-<text class="row" x="14" y="101.47" textLength="267.3" xml:space="preserve" style="animation-delay:0.72s">full-stack dev. laravel for work,</text>
-<text class="row" x="14" y="122.97" textLength="283.5" xml:space="preserve" style="animation-delay:0.72s">rust/swift/kotlin for my own tools.</text>
-<g class="row" style="animation-delay:0.72s">
-<text x="14" y="156.47" textLength="121.5" xml:space="preserve"><tspan class="pr">$</tspan> <tspan class="k" style="animation-delay:0.99s">c</tspan><tspan class="k" style="animation-delay:1.02s">a</tspan><tspan class="k" style="animation-delay:1.05s">t</tspan><tspan class="k" style="animation-delay:1.08s"> </tspan><tspan class="k" style="animation-delay:1.11s">s</tspan><tspan class="k" style="animation-delay:1.14s">t</tspan><tspan class="k" style="animation-delay:1.17s">a</tspan><tspan class="k" style="animation-delay:1.2s">c</tspan><tspan class="k" style="animation-delay:1.23s">k</tspan><tspan class="k" style="animation-delay:1.26s">.</tspan><tspan class="k" style="animation-delay:1.29s">t</tspan><tspan class="k" style="animation-delay:1.32s">x</tspan><tspan class="k" style="animation-delay:1.35s">t</tspan></text>
-<rect class="cur tc" x="30.2" y="144.87" width="7.45" height="15.66" style="animation:mv2 0.39s steps(13) 0.96s both,on 0.71s linear 0.72s"/>
+<text x="14" y="80.47" textLength="340.2" xml:space="preserve">petar simonović · bijelo polje, montenegro</text>
+<text x="14" y="101.97" textLength="267.3" xml:space="preserve">full-stack dev. laravel for work,</text>
+<text x="14" y="123.47" textLength="283.5" xml:space="preserve">rust/swift/kotlin for my own tools.</text>
+<g class="row" style="animation-delay:1.32s">
+<text x="14" y="156.97" textLength="121.5" xml:space="preserve"><tspan class="pr">$</tspan> <tspan class="k" style="animation-delay:1.67s">c</tspan><tspan class="k" style="animation-delay:1.72s">a</tspan><tspan class="k" style="animation-delay:1.77s">t</tspan><tspan class="k" style="animation-delay:1.82s"> </tspan><tspan class="k" style="animation-delay:1.87s">s</tspan><tspan class="k" style="animation-delay:1.92s">t</tspan><tspan class="k" style="animation-delay:1.97s">a</tspan><tspan class="k" style="animation-delay:2.02s">c</tspan><tspan class="k" style="animation-delay:2.07s">k</tspan><tspan class="k" style="animation-delay:2.12s">.</tspan><tspan class="k" style="animation-delay:2.17s">t</tspan><tspan class="k" style="animation-delay:2.22s">x</tspan><tspan class="k" style="animation-delay:2.27s">t</tspan></text>
+<rect class="cur tc" x="30.2" y="145.37" width="7.45" height="15.66" style="animation:mv2 0.65s steps(13) 1.62s both,on 1.13s linear 1.32s"/>
 </g>
-<text class="row" x="14" y="177.97" textLength="348.3" xml:space="preserve" style="animation-delay:1.45s"><tspan class="m">web     </tspan>php · laravel · livewire · filament</text>
-<text class="row" x="14" y="199.47" textLength="291.6" xml:space="preserve" style="animation-delay:1.45s">        typescript · react · next.js</text>
-<text class="row" x="14" y="220.97" textLength="259.2" xml:space="preserve" style="animation-delay:1.45s"><tspan class="m">data    </tspan>mysql · postgres · redis</text>
-<text class="row" x="14" y="242.47" textLength="291.6" xml:space="preserve" style="animation-delay:1.45s"><tspan class="m">native  </tspan>rust + tauri · swift/swiftui</text>
-<text class="row" x="14" y="263.98" textLength="243" xml:space="preserve" style="animation-delay:1.45s">        kotlin, java (android)</text>
-<text class="row" x="14" y="285.48" textLength="315.9" xml:space="preserve" style="animation-delay:1.45s"><tspan class="m">ai      </tspan>claude api · mcp · claude code,</text>
-<text class="row" x="14" y="306.98" textLength="275.4" xml:space="preserve" style="animation-delay:1.45s">        several agents in parallel</text>
-<text class="row" x="14" y="328.48" textLength="226.8" xml:space="preserve" style="animation-delay:1.45s"><tspan class="m">also    </tspan>python (pandas) · go</text>
-<text class="row" x="14" y="349.98" textLength="307.8" xml:space="preserve" style="animation-delay:1.45s">        linux, nginx on my own servers</text>
-<g class="row" style="animation-delay:1.45s">
-<text x="14" y="383.48" textLength="89.1" xml:space="preserve"><tspan class="pr">$</tspan> <tspan class="k" style="animation-delay:1.72s">l</tspan><tspan class="k" style="animation-delay:1.75s">s</tspan><tspan class="k" style="animation-delay:1.78s"> </tspan><tspan class="k" style="animation-delay:1.81s">~</tspan><tspan class="k" style="animation-delay:1.84s">/</tspan><tspan class="k" style="animation-delay:1.87s">w</tspan><tspan class="k" style="animation-delay:1.9s">o</tspan><tspan class="k" style="animation-delay:1.93s">r</tspan><tspan class="k" style="animation-delay:1.96s">k</tspan></text>
-<rect class="cur tc" x="30.2" y="371.87" width="7.45" height="15.66" style="animation:mv3 0.27s steps(9) 1.69s both,on 0.59s linear 1.45s"/>
+<text x="14" y="178.47" textLength="348.3" xml:space="preserve"><tspan class="m">web     </tspan>php · laravel · livewire · filament</text>
+<text x="14" y="199.97" textLength="291.6" xml:space="preserve">        typescript · react · next.js</text>
+<text x="14" y="221.47" textLength="259.2" xml:space="preserve"><tspan class="m">data    </tspan>mysql · postgres · redis</text>
+<text x="14" y="242.97" textLength="291.6" xml:space="preserve"><tspan class="m">native  </tspan>rust + tauri · swift/swiftui</text>
+<text x="14" y="264.48" textLength="243" xml:space="preserve">        kotlin, java (android)</text>
+<text x="14" y="285.98" textLength="315.9" xml:space="preserve"><tspan class="m">ai      </tspan>claude api · mcp · claude code,</text>
+<text x="14" y="307.48" textLength="275.4" xml:space="preserve">        several agents in parallel</text>
+<text x="14" y="328.98" textLength="226.8" xml:space="preserve"><tspan class="m">also    </tspan>python (pandas) · go</text>
+<text x="14" y="350.48" textLength="307.8" xml:space="preserve">        linux, nginx on my own servers</text>
+<g class="row" style="animation-delay:3.17s">
+<text x="14" y="383.98" textLength="89.1" xml:space="preserve"><tspan class="pr">$</tspan> <tspan class="k" style="animation-delay:3.52s">l</tspan><tspan class="k" style="animation-delay:3.57s">s</tspan><tspan class="k" style="animation-delay:3.62s"> </tspan><tspan class="k" style="animation-delay:3.67s">~</tspan><tspan class="k" style="animation-delay:3.72s">/</tspan><tspan class="k" style="animation-delay:3.77s">w</tspan><tspan class="k" style="animation-delay:3.82s">o</tspan><tspan class="k" style="animation-delay:3.87s">r</tspan><tspan class="k" style="animation-delay:3.92s">k</tspan></text>
+<rect class="cur tc" x="30.2" y="372.37" width="7.45" height="15.66" style="animation:mv3 0.45s steps(9) 3.47s both,on 0.93s linear 3.17s"/>
 </g>
-<text class="row" x="14" y="404.98" textLength="275.4" xml:space="preserve" style="animation-delay:2.06s">halo/              <tspan class="m">laravel, claude</tspan></text>
-<text class="row" x="14" y="426.48" textLength="332.1" xml:space="preserve" style="animation-delay:2.06s">  ai receptionist for salons and clinics,</text>
-<text class="row" x="14" y="447.98" textLength="226.8" xml:space="preserve" style="animation-delay:2.06s">  books appointments in chat</text>
-<text class="row" x="14" y="469.48" textLength="243" xml:space="preserve" style="animation-delay:2.06s">server-connect/    <tspan class="m">rust, tauri</tspan></text>
-<text class="row" x="14" y="490.98" textLength="348.3" xml:space="preserve" style="animation-delay:2.06s">  mac app: ssh, tunnels, logs + mcp server,</text>
-<text class="row" x="14" y="512.48" textLength="218.7" xml:space="preserve" style="animation-delay:2.06s">  allow/ask/deny per server</text>
-<text class="row" x="14" y="533.98" textLength="194.4" xml:space="preserve" style="animation-delay:2.06s">claude-usage/      <tspan class="m">swift</tspan></text>
-<text class="row" x="14" y="555.48" textLength="356.4" xml:space="preserve" style="animation-delay:2.06s">  menu bar app, claude limits for 3 accounts</text>
-<text class="row" x="14" y="576.98" textLength="202.5" xml:space="preserve" style="animation-delay:2.06s">printbridge/       <tspan class="m">kotlin</tspan></text>
-<text class="row" x="14" y="598.48" textLength="291.6" xml:space="preserve" style="animation-delay:2.06s">  macrodroid to pos thermal printer,</text>
-<text class="row" x="14" y="619.98" textLength="137.7" xml:space="preserve" style="animation-delay:2.06s">  no print dialog</text>
-<text class="row" x="14" y="641.48" textLength="251.1" xml:space="preserve" style="animation-delay:2.06s">radiobijelopolje/  <tspan class="m">next.js, php</tspan></text>
-<text class="row" x="14" y="662.98" textLength="283.5" xml:space="preserve" style="animation-delay:2.06s">  radiobijelopolje.me, site + admin</text>
-<g class="row" style="animation-delay:2.06s">
-<text x="14" y="696.48" textLength="153.9" xml:space="preserve"><tspan class="pr">$</tspan> <tspan class="k" style="animation-delay:2.33s">c</tspan><tspan class="k" style="animation-delay:2.36s">a</tspan><tspan class="k" style="animation-delay:2.39s">t</tspan><tspan class="k" style="animation-delay:2.42s"> </tspan><tspan class="k" style="animation-delay:2.45s">~</tspan><tspan class="k" style="animation-delay:2.48s">/</tspan><tspan class="k" style="animation-delay:2.51s">h</tspan><tspan class="k" style="animation-delay:2.54s">i</tspan><tspan class="k" style="animation-delay:2.57s">s</tspan><tspan class="k" style="animation-delay:2.6s">t</tspan><tspan class="k" style="animation-delay:2.63s">o</tspan><tspan class="k" style="animation-delay:2.66s">r</tspan><tspan class="k" style="animation-delay:2.69s">y</tspan><tspan class="k" style="animation-delay:2.72s">.</tspan><tspan class="k" style="animation-delay:2.75s">l</tspan><tspan class="k" style="animation-delay:2.78s">o</tspan><tspan class="k" style="animation-delay:2.81s">g</tspan></text>
-<rect class="cur tc" x="30.2" y="684.87" width="7.45" height="15.66" style="animation:mv4 0.51s steps(17) 2.3s both,on 0.83s linear 2.06s"/>
+<text x="14" y="405.48" textLength="275.4" xml:space="preserve">halo/              <tspan class="m">laravel, claude</tspan></text>
+<text x="14" y="426.98" textLength="332.1" xml:space="preserve">  ai receptionist for salons and clinics,</text>
+<text x="14" y="448.48" textLength="226.8" xml:space="preserve">  books appointments in chat</text>
+<text x="14" y="469.98" textLength="243" xml:space="preserve">server-connect/    <tspan class="m">rust, tauri</tspan></text>
+<text x="14" y="491.48" textLength="348.3" xml:space="preserve">  mac app: ssh, tunnels, logs + mcp server,</text>
+<text x="14" y="512.98" textLength="218.7" xml:space="preserve">  allow/ask/deny per server</text>
+<text x="14" y="534.48" textLength="194.4" xml:space="preserve">claude-usage/      <tspan class="m">swift</tspan></text>
+<text x="14" y="555.98" textLength="356.4" xml:space="preserve">  menu bar app, claude limits for 3 accounts</text>
+<text x="14" y="577.48" textLength="202.5" xml:space="preserve">printbridge/       <tspan class="m">kotlin</tspan></text>
+<text x="14" y="598.98" textLength="291.6" xml:space="preserve">  macrodroid to pos thermal printer,</text>
+<text x="14" y="620.48" textLength="137.7" xml:space="preserve">  no print dialog</text>
+<text x="14" y="641.98" textLength="251.1" xml:space="preserve">radiobijelopolje/  <tspan class="m">next.js, php</tspan></text>
+<text x="14" y="663.48" textLength="283.5" xml:space="preserve">  radiobijelopolje.me, site + admin</text>
+<g class="row" style="animation-delay:5.14s">
+<text x="14" y="696.98" textLength="153.9" xml:space="preserve"><tspan class="pr">$</tspan> <tspan class="k" style="animation-delay:5.49s">c</tspan><tspan class="k" style="animation-delay:5.54s">a</tspan><tspan class="k" style="animation-delay:5.59s">t</tspan><tspan class="k" style="animation-delay:5.64s"> </tspan><tspan class="k" style="animation-delay:5.69s">~</tspan><tspan class="k" style="animation-delay:5.74s">/</tspan><tspan class="k" style="animation-delay:5.79s">h</tspan><tspan class="k" style="animation-delay:5.84s">i</tspan><tspan class="k" style="animation-delay:5.89s">s</tspan><tspan class="k" style="animation-delay:5.94s">t</tspan><tspan class="k" style="animation-delay:5.99s">o</tspan><tspan class="k" style="animation-delay:6.04s">r</tspan><tspan class="k" style="animation-delay:6.09s">y</tspan><tspan class="k" style="animation-delay:6.14s">.</tspan><tspan class="k" style="animation-delay:6.19s">l</tspan><tspan class="k" style="animation-delay:6.24s">o</tspan><tspan class="k" style="animation-delay:6.29s">g</tspan></text>
+<rect class="cur tc" x="30.2" y="685.37" width="7.45" height="15.66" style="animation:mv4 0.85s steps(17) 5.44s both,on 1.33s linear 5.14s"/>
 </g>
-<text class="row" x="14" y="717.98" textLength="162" xml:space="preserve" style="animation-delay:2.91s"><tspan class="m">2022  </tspan>cortex academy</text>
-<text class="row" x="14" y="739.48" textLength="348.3" xml:space="preserve" style="animation-delay:2.91s"><tspan class="m">2023  </tspan>betterEdu (team intelecto) · ketering</text>
-<text class="row" x="14" y="760.98" textLength="129.6" xml:space="preserve" style="animation-delay:2.91s"><tspan class="m">now   </tspan>udg · fist</text>
-<g class="row" style="animation-delay:2.91s">
-<text x="14" y="794.48" textLength="89.1" xml:space="preserve"><tspan class="pr">$</tspan> <tspan class="k" style="animation-delay:3.18s">.</tspan><tspan class="k" style="animation-delay:3.21s">/</tspan><tspan class="k" style="animation-delay:3.24s">c</tspan><tspan class="k" style="animation-delay:3.27s">o</tspan><tspan class="k" style="animation-delay:3.3s">n</tspan><tspan class="k" style="animation-delay:3.33s">t</tspan><tspan class="k" style="animation-delay:3.36s">a</tspan><tspan class="k" style="animation-delay:3.39s">c</tspan><tspan class="k" style="animation-delay:3.42s">t</tspan></text>
-<rect class="cur tc" x="30.2" y="782.87" width="7.45" height="15.66" style="animation:mv5 0.27s steps(9) 3.15s both,on 0.59s linear 2.91s"/>
+<text x="14" y="718.48" textLength="162" xml:space="preserve"><tspan class="m">2022  </tspan>cortex academy</text>
+<text x="14" y="739.98" textLength="348.3" xml:space="preserve"><tspan class="m">2023  </tspan>betterEdu (team intelecto) · ketering</text>
+<text x="14" y="761.48" textLength="129.6" xml:space="preserve"><tspan class="m">now   </tspan>udg · fist</text>
+<g class="row" style="animation-delay:6.71s">
+<text x="14" y="794.98" textLength="89.1" xml:space="preserve"><tspan class="pr">$</tspan> <tspan class="k" style="animation-delay:7.06s">.</tspan><tspan class="k" style="animation-delay:7.11s">/</tspan><tspan class="k" style="animation-delay:7.16s">c</tspan><tspan class="k" style="animation-delay:7.21s">o</tspan><tspan class="k" style="animation-delay:7.26s">n</tspan><tspan class="k" style="animation-delay:7.31s">t</tspan><tspan class="k" style="animation-delay:7.36s">a</tspan><tspan class="k" style="animation-delay:7.41s">c</tspan><tspan class="k" style="animation-delay:7.46s">t</tspan></text>
+<rect class="cur tc" x="30.2" y="783.37" width="7.45" height="15.66" style="animation:mv5 0.45s steps(9) 7.01s both,on 0.93s linear 6.71s"/>
 </g>
-<path class="arr row" style="animation-delay:3.52s" d="M18.05 806.52V816.51M14.81 813.27L18.05 816.51L21.29 813.27"/>
-<rect class="frame" x=".5" y=".5" width="399" height="834" rx="8"/>
+<g clip-path="url(#ta)">
+<rect class="cv" x="11" y="65" width="378" height="21.5" style="animation-delay:1.08s"/>
+<rect class="cv" x="11" y="86.5" width="378" height="21.5" style="animation-delay:1.16s"/>
+<rect class="cv" x="11" y="108" width="378" height="21.5" style="animation-delay:1.24s"/>
+<rect class="cv" x="11" y="163" width="378" height="21.5" style="animation-delay:2.45s"/>
+<rect class="cv" x="11" y="184.5" width="378" height="21.5" style="animation-delay:2.53s"/>
+<rect class="cv" x="11" y="206" width="378" height="21.5" style="animation-delay:2.61s"/>
+<rect class="cv" x="11" y="227.5" width="378" height="21.5" style="animation-delay:2.69s"/>
+<rect class="cv" x="11" y="249" width="378" height="21.5" style="animation-delay:2.77s"/>
+<rect class="cv" x="11" y="270.5" width="378" height="21.5" style="animation-delay:2.85s"/>
+<rect class="cv" x="11" y="292" width="378" height="21.5" style="animation-delay:2.93s"/>
+<rect class="cv" x="11" y="313.5" width="378" height="21.5" style="animation-delay:3.01s"/>
+<rect class="cv" x="11" y="335" width="378" height="21.5" style="animation-delay:3.09s"/>
+<rect class="cv" x="11" y="390" width="378" height="21.5" style="animation-delay:4.1s"/>
+<rect class="cv" x="11" y="411.5" width="378" height="21.5" style="animation-delay:4.18s"/>
+<rect class="cv" x="11" y="433" width="378" height="21.5" style="animation-delay:4.26s"/>
+<rect class="cv" x="11" y="454.5" width="378" height="21.5" style="animation-delay:4.34s"/>
+<rect class="cv" x="11" y="476" width="378" height="21.5" style="animation-delay:4.42s"/>
+<rect class="cv" x="11" y="497.5" width="378" height="21.5" style="animation-delay:4.5s"/>
+<rect class="cv" x="11" y="519" width="378" height="21.5" style="animation-delay:4.58s"/>
+<rect class="cv" x="11" y="540.5" width="378" height="21.5" style="animation-delay:4.66s"/>
+<rect class="cv" x="11" y="562" width="378" height="21.5" style="animation-delay:4.74s"/>
+<rect class="cv" x="11" y="583.5" width="378" height="21.5" style="animation-delay:4.82s"/>
+<rect class="cv" x="11" y="605" width="378" height="21.5" style="animation-delay:4.9s"/>
+<rect class="cv" x="11" y="626.5" width="378" height="21.5" style="animation-delay:4.98s"/>
+<rect class="cv" x="11" y="648" width="378" height="21.5" style="animation-delay:5.06s"/>
+<rect class="cv" x="11" y="703" width="378" height="21.5" style="animation-delay:6.47s"/>
+<rect class="cv" x="11" y="724.5" width="378" height="21.5" style="animation-delay:6.55s"/>
+<rect class="cv" x="11" y="746" width="378" height="21.5" style="animation-delay:6.63s"/>
+</g>
+<path class="frame" d="M.5 803V8.5a8 8 0 0 1 8-8H391.5a8 8 0 0 1 8 8V803"/>
 </svg>

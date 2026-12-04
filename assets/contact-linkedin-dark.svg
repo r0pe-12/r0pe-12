@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 24" width="830" height="24" preserveAspectRatio="none" role="img" aria-label="linkedin: linkedin.com/in/petar-simonovic-b904661aa">
+<title>linkedin: linkedin.com/in/petar-simonovic-b904661aa</title>
+<style>svg{--bg:#0d1117;--bar:#151b23;--line:#30363d;--t:#d1d7e0;--m:#7d8590;--g:#3fb950;--dot:#30363d}text{font-family:ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", "DejaVu Sans Mono", monospace;font-size:15px;font-variant-ligatures:none;white-space:pre;fill:var(--t)}.bg{fill:var(--bg)}.bar{fill:var(--bar)}.ln{stroke:var(--line)}.dot{fill:var(--dot)}.frame{fill:none;stroke:var(--line)}.m{fill:var(--m)}.pr{fill:var(--g)}.cur{fill:var(--t)}.ul{stroke:var(--m);stroke-opacity:.7}.tc{opacity:0}.cv{fill:var(--bg);opacity:0;animation:wipe 0.11s linear backwards}@keyframes wipe{from{opacity:1;transform:translateX(0)}to{opacity:1;transform:translateX(780px)}}@keyframes in{from{opacity:0}to{opacity:1}}@keyframes key{from{fill-opacity:0}to{fill-opacity:1}}@keyframes on{from{opacity:1}to{opacity:1}}.row{animation:in 1ms linear both}.k{animation:key 1ms linear both}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<defs><clipPath id="ta"><rect x="25" y="-2" width="780" height="28"/></clipPath></defs>
+<path class="bg" d="M.5 -2V26H829.5V-2Z"/>
+<text x="28" y="17.25" textLength="468" xml:space="preserve"><tspan class="m">linkedin   </tspan>linkedin.com/in/petar-simonovic-b904661aa</text>
+<path class="ul" d="M127 20.5h369"/>
+<g clip-path="url(#ta)">
+<rect class="cv" x="25" y="0" width="780" height="24" style="animation-delay:7.27s"/>
+</g>
+<path class="frame" d="M.5 -2V26M829.5 -2V26"/>
+</svg>
